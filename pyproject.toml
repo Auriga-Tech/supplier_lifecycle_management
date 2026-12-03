@@ -1,7 +1,7 @@
 [project]
 name = "supplier_lifecycle"
 authors = [
-    { name = "Auriga IT", email = "rahul.chaudhary@aurigait.com"}
+    { name = "Auriga IT", email = "ronak@aurigait.com"}
 ]
 description = "Supplier onboarding and deboarding lifecycle management for Frappe/ERPNext"
 requires-python = ">=3.14"
